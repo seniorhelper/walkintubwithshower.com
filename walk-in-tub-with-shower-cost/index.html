@@ -348,6 +348,7 @@
 <script>(function(){var f=document.getElementById('comboBuilder'),o=document.getElementById('builderOut'),g=document.getElementById('builderGo');if(!f)return;function list(){return [].slice.call(f.querySelectorAll('input:checked')).map(function(i){return i.value})}function show(){var l=list();o.textContent=l.length?'Quote these: '+l.join('; ')+'.':'Nothing selected yet.'}f.addEventListener('change',show);g.addEventListener('click',function(){var l=list();var n=document.getElementById('q-notes');if(n&&l.length){var s='Please price: '+l.join('; ')+'.';n.value=n.value?n.value+'\n'+s:s}})})();</script>
 <script src="/assets/quote.js" defer></script>
 <script src="/lead-send.js" defer></script>
+<script src="/assets/cyber.js?v=1" defer></script>
 <script src="/assets/a11y.js?v=1" defer></script>
 <script src="/assets/bot.js?v=1" defer data-config="/assets/bot-config.json?v=1" data-core="/assets/bot-core.json?v=1"></script>
 </body>
