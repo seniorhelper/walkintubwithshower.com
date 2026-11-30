@@ -47,6 +47,7 @@
     var data = {
       name: name.value.trim(), phone: phone.value.trim(), email: email.value.trim(), zip: zip.value.trim(),
       household: f['household'].value, install: f['install'].value, notes: f['notes'].value.trim(),
+      promo: f['promo'] ? f['promo'].value : '',
       page: location.pathname,
       _subject: 'Walk-in tub with shower inquiry: walkintubwithshower.com',
       _template: 'table', _captcha: 'false'
