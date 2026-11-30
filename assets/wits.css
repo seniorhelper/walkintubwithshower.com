@@ -236,3 +236,6 @@ details.data summary{cursor:pointer;font-weight:700;color:var(--brand)}
 .sh-cta{background:var(--cta);color:var(--cta-ink)!important}
 .sh-cta:hover{background:#ffa77d!important}
 .sh-nav summary.on{background:var(--brand-tint);color:var(--brand)}
+/* Nov 2026: couples routine planner */
+.cp-bar{display:flex;height:34px;border-radius:10px;overflow:hidden;margin:.4rem 0 .3rem;border:1px solid #c8d6e0}
+.cp-bar span{display:block;min-width:4px}

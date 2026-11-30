@@ -43,4 +43,19 @@ Allow: /
 User-agent: *
 Allow: /
 
+User-agent: Applebot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
 Sitemap: https://walkintubwithshower.com/sitemap.xml

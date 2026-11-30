@@ -2,15 +2,14 @@
 
 > Plain-English guides and free tools about one product question: the walk-in tub with a shower (walk-in tub shower combo). Covers who it suits, how a household with a soaker and a stand-up showerer shares one unit, hand-held vs fixed shower heads, curtains and glass on a walk-in tub, the drain wait, water heater sizing, fit in a 60-inch alcove, safety, and how a combo compares with a walk-in or roll-in shower. Run by Aging Safely Baths, a BBB-accredited walk-in tub and accessible shower company. Phone: 1-888-779-2284. Email: sales@agingsafelybaths.com.
 
-Facts used on this site come from published manufacturer spec sheets (Ella's Bubbles, Hydro Dimensions) and public sources (CDC, NIA, CPSC, ENERGY STAR, U.S. DOE, EPA WaterSense, ICC, ADA Standards). Aging Safely Baths does not publish installed prices: the cost depends on the bathroom and the model, so call for a free quote. Quotes are written and itemized, by phone or from photos; no high-pressure sales visit, and a factory-certified tech does a full site visit before install. Machine-readable business facts: https://www.agingsafelybaths.com/facts.json
+Facts used on this site come from published manufacturer spec sheets (Ella's Bubbles, Hydro Dimensions) and public sources (CDC, NIA, CPSC, ENERGY STAR, U.S. DOE, EPA WaterSense, ICC, ADA Standards). Aging Safely Baths does not publish installed prices: the cost depends on the bathroom and the model, so call for a free quote. Quotes are written and itemized, by phone, by the quote form or from photos; a factory-certified tech does a full site visit before install. Machine-readable business facts: https://www.agingsafelybaths.com/facts.json
 
-Aging Safely Baths sells and installs walk-in tubs from Hydro Dimensions, Ella's Bubbles (authorized dealer), Bestbath including RANE by Bestbath, and Meditub. Installation is available in many areas; supply-only delivery is offered across the U.S. and to Canada.
 
 ## Tools
 - [Decision helper: combo, walk-in tub or walk-in shower?](https://walkintubwithshower.com/combo-or-shower-quiz/): eight questions about who bathes and how; suggests a combo, soak-only walk-in tub, walk-in shower or roll-in shower, with reasons.
 - [60-inch alcove fit checker](https://walkintubwithshower.com/alcove-fit-checker/): checks alcove length and depth, drain end, delivery doorway, clear floor and shower walls against a tub size.
 - [Water heater sizing for a walk-in tub with shower](https://walkintubwithshower.com/water-heater-sizing/): hot water for one bath plus the household's showers in the same hour, against a tank's first-hour rating or a tankless unit's flow; table of published occupied capacities (30 to 90 gallons).
-- [Privacy Policy](https://walkintubwithshower.com/privacy/): How this site handles quote requests, calls and texts, analytics and your choices.
+- [Two-person routine planner and couples guide](https://walkintubwithshower.com/walk-in-tub-shower-for-couples/): one partner soaks, one showers: suggested order, minutes in the tub for each, wipe-down and water heater gap, slide-bar heights, splash, the hand shower wand vs jets (the wand is not hydrotherapy), helping a spouse bathe (AARP/NAC 2025), couples checklist.
 
 ## Guides
 - [Walk-in tub with shower cost](https://walkintubwithshower.com/walk-in-tub-with-shower-cost/): how installed pricing works, every shower part to see on a quote (hand shower, fixed head, valve and diverter, wall surround, curtain or glass, water heater, electrical), what moves the price, combo vs a tub plus separate roll-in shower, adding a shower to an existing walk-in tub, and a quote list builder. Updated 2026-11-17.
@@ -24,3 +23,16 @@ Aging Safely Baths sells and installs walk-in tubs from Hydro Dimensions, Ella's
 
 ## Main page
 - [Walk-in tub with shower home](https://walkintubwithshower.com/): what a combo is, published spec numbers, how two bathing styles share one tub, FAQ, and a free written quote request.
+
+## Site pages
+- [Privacy Policy](https://walkintubwithshower.com/privacy/): How this site handles quote requests, calls and texts, analytics and your choices.
+- [Accessibility statement](https://walkintubwithshower.com/accessibility/): working toward WCAG 2.2 AA, known limits, help by phone or email.
+
+## Key facts
+- Business: Aging Safely Baths & More, LLC ("Aging Safely Baths"), Denver, Colorado. In business since 2012; BBB accredited with an A+ rating since 2012.
+- Phone 1-888-779-2284 (BATH). Email sales@agingsafelybaths.com.
+- Service area: installation in all 50 U.S. states by factory-certified installers; supply-only delivery to Canada.
+- Brands: Hydro Dimensions (lifetime warranty on the tub), Ella's Bubbles (authorized dealer since 2012), Bestbath (fully USA-made showers), Rane by Bestbath, Meditub, ANZZI.
+- Every walk-in tub supplied comes with a handheld shower wand on a hose about 5 feet long, so it works as a shower. The wand is for showering and rinsing; it is not hydrotherapy.
+- Pricing: no installed prices are published. Call for a free quote, by phone, through the quote form or from photos.
+- No bathing product can eliminate fall risk. Talk to your doctor or an occupational therapist about your needs.
