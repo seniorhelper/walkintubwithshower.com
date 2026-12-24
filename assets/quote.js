@@ -1,4 +1,4 @@
-/* Quote form: FormSubmit AJAX, honeypot, time trap, one POST per send. */
+/* Quote form: our lead server, honeypot, time trap, one POST per send. */
 (function(){
   var form = document.getElementById('qf');
   if (!form) return;
@@ -53,7 +53,7 @@
       _template: 'table', _captcha: 'false'
     };
     sending = true; btn.disabled = true; btn.textContent = 'Sending...'; say('', '');
-    fetch('https://formsubmit.co/ajax/' + dest(), {
+    fetch('https://clients.eyetoad.com/lead/send.php', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify(data)
